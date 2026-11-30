@@ -20,23 +20,53 @@ public class Bidaiaria {
     }
 
     //GETTER
-    public int getId_bidaiaria() { return id_bidaiaria; }
-    public String getNAN() { return NAN; }
-    public String getIzena() { return izena; }
-    public String getAbizenak() { return abizenak; }
-    public String getErabiltzailea() { return erabiltzailea; }
-    public String getPasahitza() { return pasahitza; }
+    public int getId_bidaiaria() {
+        return id_bidaiaria;
+    }
+
+    public String getNAN() {
+        return NAN;
+    }
+
+    public String getIzena() {
+        return izena;
+    }
+
+    public String getAbizenak() {
+        return abizenak;
+    }
+
+    public String getErabiltzailea() {
+        return erabiltzailea;
+    }
+
+    public String getPasahitza() {
+        return pasahitza;
+    }
 
     //SETTER
-    public void setId_bidaiaria(int id_bidaiaria) { this.id_bidaiaria = id_bidaiaria; }
-    public void setNAN(String NAN) { this.NAN = NAN; }
-    public void setIzena(String izena) { this.izena = izena; }
-    public void setAbizenak(String abizenak) { this.abizenak = abizenak; }
-    public void setErabiltzailea(String erabiltzailea) { this.erabiltzailea = erabiltzailea; }
-    public void setPasahitza(String pasahitza) { this.pasahitza = pasahitza; }
-
-    //METODOAK
-    public boolean loginEgin(String erabiltzailea, String pasahitza) {
-        return this.erabiltzailea.equals(erabiltzailea) && this.pasahitza.equals(pasahitza);
+    public void setId_bidaiaria(int id_bidaiaria) {
+        this.id_bidaiaria = id_bidaiaria;
     }
+
+    public void setNAN(String NAN) {
+        this.NAN = NAN;
+    }
+
+    public void setIzena(String izena) {
+        this.izena = izena;
+    }
+
+    public void setAbizenak(String abizenak) {
+        this.abizenak = abizenak;
+    }
+
+    public void setErabiltzailea(String erabiltzailea) {
+        this.erabiltzailea = erabiltzailea;
+    }
+
+    public void setPasahitza(String pasahitza) {
+        this.pasahitza = pasahitza;
+    }
+
 }

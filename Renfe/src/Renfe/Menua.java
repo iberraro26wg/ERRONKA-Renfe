@@ -1,11 +1,13 @@
+import Renfe.Bidaiaria;
+import Renfe.Geltokia;
+import Renfe.Ibilbidea;
 import Renfe.Sistema;
-
+import Renfe.Trena;
 import java.util.Scanner;
 
 void main(String[] args) {
     Scanner sc = new Scanner(System.in);
     Sistema sistema = new Sistema();
-    sistema.datuakSartu();
 
     System.out.println("Aukeratu betekizuna: ");
     System.out.println("1. Trena bilatu");
@@ -22,7 +24,7 @@ void main(String[] args) {
 
                 break;
             case 2:
-                sistema.bileteaErosi(sc);
+                sistema.bileteaErosi(sc, bidaiaria, trena, irteera, helmuga, bidaiData, gaurkoData);
                 break;
             case 3:
 
