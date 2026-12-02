@@ -7,7 +7,6 @@ import java.time.format.DateTimeParseException;
 import java.util.Locale;
 import java.util.Scanner;
 
-
 public class Sistema {
     //ATRIBUTUAK
     public static final int MAX_GELTOKIAK = 20;
@@ -256,7 +255,7 @@ public class Sistema {
     }
 
     private void erreserbaInprimatu(Erreserbak e) {
-        System.out.println("Kodea: " + e.getId_erreserba());
+        System.out.println("Kodea: " + e.getKodea());
         System.out.println("Bidaiaria: " + e.getBidaiaria().getIzena() + " " + e.getBidaiaria().getAbizenak());
         System.out.println("Trena: " + e.getTrena().getId_trena() + " (" + e.getTrena().getIbilbidea().getIzena() + ")");
         System.out.println("Irteera: " + e.getIrteera().getIzena() + " -> Helmuga: " + e.getHelmuga().getIzena());
